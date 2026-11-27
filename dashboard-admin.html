@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Dashboard Admin - KostCare</title>
+
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+  <div class="app-layout">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-icon">⌂</div>
+
+        <div>
+          <strong>KostCare</strong>
+          <span>Sistem Pengaduan Kos</span>
+        </div>
+      </div>
+
+      <div class="sidebar-label">
+        <strong>Portal Administrator</strong>
+        <span>Kendali Operasional Kos</span>
+      </div>
+
+      <nav class="sidebar-menu">
+        <a href="dashboard-admin.html" class="active">
+          ▦ &nbsp; Dashboard Admin
+        </a>
+
+        <a href="#semua-pengaduan">
+          ▤ &nbsp; Semua Pengaduan
+        </a>
+      </nav>
+
+      <a href="index.html" class="logout">Keluar</a>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <span>Sistem Manajemen KostCare / Dashboard Admin</span>
+
+        <div class="user-info">
+          <strong>Bu Maya</strong>
+          <span>Pengelola Kos · Admin</span>
+        </div>
+      </header>
+
+      <div class="page-content">
+        <section class="page-heading">
+          <h1>Halo, Bu Maya 👋</h1>
+
+          <p>
+            Pantau dan kelola pengaduan fasilitas kos dari penghuni.
+          </p>
+        </section>
+
+        <section class="stats-grid">
+          <article class="stat-card">
+            <span>Total Pengaduan Kos</span>
+            <strong>3</strong>
+            <small>Semua laporan tercatat</small>
+          </article>
+
+          <article class="stat-card">
+            <span>Menunggu Penanganan</span>
+            <strong>1</strong>
+            <small>Perlu ditinjau segera</small>
+          </article>
+
+          <article class="stat-card">
+            <span>Sedang Diproses</span>
+            <strong>1</strong>
+            <small>Penanganan berlangsung</small>
+          </article>
+
+          <article class="stat-card">
+            <span>Telah Selesai</span>
+            <strong>1</strong>
+            <small>Perbaikan telah selesai</small>
+          </article>
+        </section>
+
+        <section
+          class="content-card complaint-guide"
+          id="semua-pengaduan"
+        >
+          <div class="card-heading">
+            <div>
+              <h2>Semua Pengaduan Kos</h2>
+
+              <p>
+                Daftar laporan penghuni yang perlu dipantau
+                oleh pengelola.
+              </p>
+            </div>
+          </div>
+
+          <div class="complaint-list">
+            <article class="complaint-item">
+              <div class="complaint-info">
+                <span class="report-id">KC-001</span>
+                <h3>Keran kamar mandi bocor</h3>
+                <p>Nisa · Kamar A03 · Air dan Plumbing</p>
+                <small>26 Oktober 2026</small>
+              </div>
+
+              <div class="complaint-actions">
+                <span class="complaint-status processing">
+                  Diproses
+                </span>
+
+                <a
+                  href="detail-admin.html"
+                  class="secondary-button"
+                >
+                  Lihat Detail
+                </a>
+              </div>
+            </article>
+
+            <article class="complaint-item">
+              <div class="complaint-info">
+                <span class="report-id">KC-002</span>
+                <h3>Lampu kamar mati</h3>
+                <p>Nisa · Kamar A03 · Listrik</p>
+                <small>26 Oktober 2026</small>
+              </div>
+
+              <div class="complaint-actions">
+                <span class="complaint-status waiting">
+                  Menunggu
+                </span>
+              </div>
+            </article>
+
+            <article class="complaint-item">
+              <div class="complaint-info">
+                <span class="report-id">KC-003</span>
+                <h3>Kunci pintu sulit diputar</h3>
+                <p>Nisa · Kamar A03 · Pintu dan Kunci</p>
+                <small>25 Oktober 2026</small>
+              </div>
+
+              <div class="complaint-actions">
+                <span class="complaint-status finished">
+                  Selesai
+                </span>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

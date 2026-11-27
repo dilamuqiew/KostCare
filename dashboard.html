@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Dashboard Penghuni - KostCare</title>
+
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+  <div class="app-layout">
+    <!-- Menu samping -->
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-icon">⌂</div>
+
+        <div>
+          <strong>KostCare</strong>
+          <span>Sistem Pengaduan Kos</span>
+        </div>
+      </div>
+
+      <div class="sidebar-label">
+        <strong>Panel Layanan</strong>
+        <span>Akses Terpadu Fasilitas</span>
+      </div>
+
+      <nav class="sidebar-menu">
+        <a href="dashboard.html" class="active">▦ &nbsp; Dashboard</a>
+        <a href="pengaduan-baru.html">⊕ &nbsp; Buat Pengaduan</a>
+        <a href="pengaduan-saya.html">▤ &nbsp; Pengaduan Saya</a>
+      </nav>
+
+      <a href="index.html" class="logout">Keluar</a>
+    </aside>
+
+    <!-- Isi halaman -->
+    <main class="main-content">
+      <header class="topbar">
+        <span>Sistem Manajemen KostCare / Dashboard Penghuni</span>
+
+        <div class="user-info">
+          <strong>Nisa</strong>
+          <span>Penghuni · Kamar A03</span>
+        </div>
+      </header>
+
+      <div class="page-content">
+        <section class="welcome-card">
+          <div>
+            <span class="room-badge">Kamar A03 · Gedung Melati Lt. 2</span>
+
+            <h1>Halo, Nisa 👋</h1>
+
+            <p>
+              Pantau status perbaikan fasilitas kos Anda secara berkala
+              di sini. Laporkan kendala agar pengelola dapat
+              menindaklanjutinya.
+            </p>
+          </div>
+
+          <a href="pengaduan-baru.html" class="primary-button">
+            + Buat Pengaduan Baru
+          </a>
+        </section>
+
+        <section class="stats-grid">
+          <article class="stat-card">
+            <span>Total Pengaduan</span>
+            <strong>3</strong>
+            <small>Semua riwayat pengajuan</small>
+          </article>
+
+          <article class="stat-card">
+            <span>Menunggu</span>
+            <strong>1</strong>
+            <small>Perlu penanganan petugas</small>
+          </article>
+
+          <article class="stat-card">
+            <span>Diproses</span>
+            <strong>1</strong>
+            <small>Sedang dikerjakan</small>
+          </article>
+
+          <article class="stat-card">
+            <span>Selesai</span>
+            <strong>1</strong>
+            <small>Perbaikan telah selesai</small>
+          </article>
+        </section>
+
+        <section class="dashboard-grid">
+          <article class="content-card">
+            <div class="card-heading">
+              <div>
+                <h2>Daftar Laporan Terbaru</h2>
+                <p>Perkembangan laporan fasilitas kos Anda</p>
+              </div>
+
+              <a href="pengaduan-saya.html">Lihat Semua</a>
+            </div>
+
+            <div class="report-list">
+              <div class="report-item">
+                <span class="report-id">KC-001</span>
+
+                <div>
+                  <strong>Keran kamar mandi bocor</strong>
+                  <small>Air menetes terus-menerus</small>
+                </div>
+
+                <span class="report-room">Kamar A03</span>
+              </div>
+
+              <div class="report-item">
+                <span class="report-id">KC-002</span>
+
+                <div>
+                  <strong>Lampu kamar mati</strong>
+                  <small>Lampu utama tidak menyala</small>
+                </div>
+
+                <span class="report-room">Kamar A03</span>
+              </div>
+
+              <div class="report-item">
+                <span class="report-id">KC-003</span>
+
+                <div>
+                  <strong>Kunci pintu sulit diputar</strong>
+                  <small>Silinder macet dari sisi dalam</small>
+                </div>
+
+                <span class="report-room">Kamar A03</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="content-card active-ticket">
+            <span class="ticket-label">TIKET BERLANGSUNG · KC-001</span>
+
+            <h2>Keran Kamar Mandi Bocor</h2>
+
+            <p>Air menetes terus-menerus di area wastafel kamar mandi.</p>
+
+            <div class="ticket-details">
+              <div>
+                <span>Lokasi</span>
+                <strong>Kamar A03</strong>
+              </div>
+
+              <div>
+                <span>Tanggal Lapor</span>
+                <strong>26 Oktober 2026</strong>
+              </div>
+
+              <div>
+                <span>Status</span>
+                <strong class="status-badge">Diproses</strong>
+              </div>
+            </div>
+
+            <a href="detail-pengaduan.html" class="secondary-button">
+              Lihat Detail
+            </a>
+          </article>
+        </section>
+
+        <section class="help-section">
+          <h2>Panduan & Bantuan Penghuni</h2>
+
+          <div class="help-grid">
+            <article class="content-card">
+              <h3>Sertakan Foto Kerusakan</h3>
+              <p>Ambil foto yang jelas agar pengelola dapat memahami kendala.</p>
+            </article>
+
+            <article class="content-card">
+              <h3>Jam Kunjungan Teknisi</h3>
+              <p>Perbaikan rutin dilakukan pukul 09.00–17.00 WIB.</p>
+            </article>
+
+            <article class="content-card">
+              <h3>Kontak Darurat</h3>
+              <p>Hubungi pengelola kos jika terjadi kendala yang mendesak.</p>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

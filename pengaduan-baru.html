@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Buat Pengaduan - KostCare</title>
+
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+  <div class="app-layout">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-icon">⌂</div>
+
+        <div>
+          <strong>KostCare</strong>
+          <span>Sistem Pengaduan Kos</span>
+        </div>
+      </div>
+
+      <div class="sidebar-label">
+        <strong>Panel Layanan</strong>
+        <span>Akses Terpadu Fasilitas</span>
+      </div>
+
+      <nav class="sidebar-menu">
+        <a href="dashboard.html">▦ &nbsp; Dashboard</a>
+
+        <a href="pengaduan-baru.html" class="active">
+          ⊕ &nbsp; Buat Pengaduan
+        </a>
+
+        <a href="pengaduan-saya.html">
+          ▤ &nbsp; Pengaduan Saya
+        </a>
+      </nav>
+
+      <a href="index.html" class="logout">Keluar</a>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <span>Sistem Manajemen KostCare / Buat Pengaduan</span>
+
+        <div class="user-info">
+          <strong>Nisa</strong>
+          <span>Penghuni · Kamar A03</span>
+        </div>
+      </header>
+
+      <div class="page-content">
+        <div class="page-heading">
+          <h1>Form Pengaduan Kerusakan Fasilitas</h1>
+
+          <p>
+            Isi formulir berikut dengan jelas agar pengelola kos dapat
+            menindaklanjuti laporan Anda.
+          </p>
+        </div>
+
+        <div class="complaint-layout">
+          <section class="content-card">
+            <form id="complaint-form">
+              <div class="input-group">
+                <label for="judul">Judul Pengaduan *</label>
+
+                <input
+                  id="judul"
+                  name="judul"
+                  type="text"
+                  minlength="5"
+                  placeholder="Contoh: Keran kamar mandi bocor"
+                  required
+                >
+
+                <small>Minimal 5 karakter.</small>
+              </div>
+
+              <div class="form-grid">
+                <div class="input-group">
+                  <label for="kategori">Kategori Kerusakan *</label>
+
+                  <select id="kategori" name="kategori" required>
+                    <option value="">Pilih kategori</option>
+                    <option>Air dan Plumbing</option>
+                    <option>Listrik</option>
+                    <option>Pintu dan Kunci</option>
+                    <option>Lainnya</option>
+                  </select>
+                </div>
+
+                <div class="input-group">
+                  <label for="lokasi">Lokasi / Nomor Kamar</label>
+
+                  <input
+                    id="lokasi"
+                    name="lokasi"
+                    type="text"
+                    value="Kamar A03"
+                    readonly
+                  >
+
+                  <small>Terisi sesuai kamar aktif Anda.</small>
+                </div>
+              </div>
+
+              <div class="input-group">
+                <label for="deskripsi">Deskripsi Kerusakan *</label>
+
+                <textarea
+                  id="deskripsi"
+                  name="deskripsi"
+                  rows="6"
+                  placeholder="Jelaskan kerusakan yang Anda alami..."
+                  required
+                ></textarea>
+
+                <small>Jelaskan kerusakan dengan jelas.</small>
+              </div>
+
+              <div class="input-group">
+                <label for="foto">
+                  Unggah Foto Bukti Kerusakan (opsional)
+                </label>
+
+                <input
+                  id="foto"
+                  name="foto"
+                  type="file"
+                  accept="image/png, image/jpeg"
+                >
+
+                <small>Format JPG atau PNG.</small>
+              </div>
+
+              <div class="form-actions">
+                <a href="dashboard.html" class="cancel-button">
+                  Batal
+                </a>
+
+                <button type="submit" class="primary-button">
+                  Kirim Pengaduan
+                </button>
+              </div>
+            </form>
+          </section>
+
+          <aside class="content-card guide-card">
+            <h2>Panduan Pengaduan</h2>
+
+            <div class="guide-item">
+              <strong>1. Jelaskan gejala dengan detail</strong>
+              <p>Sebutkan masalah dan kapan kerusakan mulai terjadi.</p>
+            </div>
+
+            <div class="guide-item">
+              <strong>2. Sertakan foto yang jelas</strong>
+              <p>Foto dapat membantu pengelola memahami kerusakan.</p>
+            </div>
+
+            <div class="guide-item">
+              <strong>3. Tunggu pemeriksaan pengelola</strong>
+              <p>Pantau perkembangan melalui menu Pengaduan Saya.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    const complaintForm = document.querySelector("#complaint-form");
+
+    complaintForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      alert(
+        "Pengaduan contoh berhasil dikirim. " +
+        "Ini adalah simulasi prototipe KostCare."
+      );
+
+      window.location.href = "pengaduan-saya.html";
+    });
+  </script>
+</body>
+</html>

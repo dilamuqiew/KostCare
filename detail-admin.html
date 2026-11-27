@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Detail Laporan Admin - KostCare</title>
+
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+  <div class="app-layout">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-icon">⌂</div>
+
+        <div>
+          <strong>KostCare</strong>
+          <span>Sistem Pengaduan Kos</span>
+        </div>
+      </div>
+
+      <div class="sidebar-label">
+        <strong>Portal Administrator</strong>
+        <span>Kendali Operasional Kos</span>
+      </div>
+
+      <nav class="sidebar-menu">
+        <a href="dashboard-admin.html">
+          ▦ &nbsp; Dashboard Admin
+        </a>
+
+        <a href="dashboard-admin.html#semua-pengaduan" class="active">
+          ▤ &nbsp; Semua Pengaduan
+        </a>
+      </nav>
+
+      <a href="index.html" class="logout">Keluar</a>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <span>Sistem Manajemen KostCare / Detail Laporan</span>
+
+        <div class="user-info">
+          <strong>Bu Maya</strong>
+          <span>Pengelola Kos · Admin</span>
+        </div>
+      </header>
+
+      <div class="page-content">
+        <a href="dashboard-admin.html" class="back-link">
+          ← Kembali ke Semua Pengaduan
+        </a>
+
+        <section class="detail-heading">
+          <div class="detail-badges">
+            <span class="detail-id">KC-001</span>
+
+            <span class="complaint-status processing">
+              Diproses sejak 09.00 WIB
+            </span>
+          </div>
+
+          <h1>Keran kamar mandi bocor</h1>
+
+          <p>
+            Detail pengaduan fasilitas yang dikirim oleh penghuni.
+          </p>
+        </section>
+
+        <div class="detail-layout">
+          <div>
+            <section class="content-card">
+              <h2>Rincian Laporan Penghuni</h2>
+
+              <div class="detail-info-grid">
+                <div>
+                  <span>Pelapor</span>
+                  <strong>Nisa</strong>
+                </div>
+
+                <div>
+                  <span>Lokasi</span>
+                  <strong>Kamar A03</strong>
+                </div>
+
+                <div>
+                  <span>Kategori Fasilitas</span>
+                  <strong>Air dan Plumbing</strong>
+                </div>
+
+                <div>
+                  <span>Waktu Masuk</span>
+                  <strong>26 Oktober 2026, 08.00 WIB</strong>
+                </div>
+              </div>
+
+              <h3>Deskripsi Masalah</h3>
+
+              <div class="description-box">
+                Keran kamar mandi tetap menetes meskipun sudah
+                ditutup rapat.
+              </div>
+            </section>
+
+            <section class="content-card detail-attachment">
+              <h2>Lampiran Foto Kerusakan</h2>
+
+              <p>
+                Bagian ini merupakan contoh lampiran pada prototipe.
+              </p>
+
+              <div class="attachment-placeholder">
+                Foto kerusakan keran kamar mandi
+              </div>
+            </section>
+          </div>
+
+          <aside>
+            <section class="content-card">
+              <h2>Kelola Status Penanganan</h2>
+
+              <p>
+                Pilih status dan tuliskan catatan penanganan.
+              </p>
+
+              <form id="status-form">
+                <div class="input-group">
+                  <label for="status">Status Penanganan</label>
+
+                  <select id="status" name="status">
+                    <option>Menunggu</option>
+                    <option selected>Diproses</option>
+                    <option>Selesai</option>
+                  </select>
+                </div>
+
+                <div class="input-group">
+                  <label for="catatan">Catatan Penanganan</label>
+
+                  <textarea
+                    id="catatan"
+                    name="catatan"
+                    rows="4"
+                  >Pengelola sedang mengatur pemeriksaan keran.</textarea>
+                </div>
+
+                <button type="submit" class="primary-button">
+                  Simpan Perubahan Status
+                </button>
+
+                <p id="pesan-status" role="status"></p>
+              </form>
+            </section>
+
+            <section class="content-card emergency-card">
+              <h2>Riwayat Perubahan Status</h2>
+
+              <div class="timeline">
+                <div class="timeline-item">
+                  <strong>Diproses</strong>
+                  <small>26 Oktober 2026 · 09.00 WIB</small>
+                  <p>Pengelola sedang mengatur pemeriksaan keran.</p>
+                </div>
+
+                <div class="timeline-item">
+                  <strong>Menunggu</strong>
+                  <small>26 Oktober 2026 · 08.00 WIB</small>
+                  <p>Laporan baru dikirim oleh penghuni.</p>
+                </div>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    const statusForm = document.querySelector("#status-form");
+    const pesanStatus = document.querySelector("#pesan-status");
+
+    statusForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      pesanStatus.textContent =
+        "Simulasi: perubahan status berhasil dipilih.";
+    });
+  </script>
+</body>
+</html>

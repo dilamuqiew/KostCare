@@ -3,27 +3,159 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>KostCare</title>
+
+  <title>Masuk - KostCare</title>
+
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <header>
-    <strong>KostCare</strong>
-    <span>Prototipe Pengaduan Fasilitas Kos</span>
+  <main class="login-container">
+    <!-- Bagian informasi KostCare -->
+    <section class="login-info">
+      <span class="info-badge">
+        <span class="badge-dot"></span>
+        Portal Resmi Manajemen Kos
+      </span>
 
-    <button id="admin">Tampilan Admin</button>
-    <button id="restart">Mulai Ulang</button>
-  </header>
+      <h1>
+        Kenyamanan Hunian<br>
+        Terjamin & Responsif
+      </h1>
 
-  <main>
-    <div class="screen">
-      <img id="design" src="" alt="">
-      <div id="controls"></div>
-    </div>
+      <p>
+        Platform terpadu untuk pelaporan fasilitas kamar,
+        pemeliharaan air dan listrik, serta komunikasi dengan
+        pengelola kos.
+      </p>
 
-    <p class="hint" id="hint"></p>
+      <div class="info-footer">
+        <strong>KostCare</strong>
+        <span>Hunian nyaman dimulai dari laporan yang jelas.</span>
+      </div>
+    </section>
+
+    <!-- Bagian formulir login -->
+    <section class="login-form-section">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">⌂</div>
+
+        <div>
+          <h2>KostCare<span>.</span></h2>
+          <p>Website Pengaduan Fasilitas Kos</p>
+        </div>
+      </div>
+
+      <div class="access-info">
+        <span class="info-icon" aria-hidden="true">ⓘ</span>
+
+        <p>
+          <strong>Informasi Akses:</strong>
+          Pilih peran Anda, lalu masuk menggunakan akun yang
+          diberikan oleh pengelola kos.
+        </p>
+      </div>
+
+      <form id="login-form">
+        <div class="form-group">
+          <label for="role">Login sebagai</label>
+
+          <select id="role" name="role" required>
+            <option value="penghuni">Penghuni</option>
+            <option value="admin">Admin</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email / ID Pengguna</label>
+
+          <input
+            type="text"
+            id="email"
+            name="email"
+            placeholder="Masukkan email atau ID"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <div class="label-row">
+            <label for="password">Kata Sandi</label>
+            <a href="#bantuan">Lupa sandi?</a>
+          </div>
+
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Masukkan kata sandi"
+            required
+          >
+        </div>
+
+        <div class="form-options">
+          <label class="remember-me">
+            <input type="checkbox" name="remember">
+            <span>Ingat saya di perangkat ini</span>
+          </label>
+        </div>
+
+        <button type="submit" class="login-button">
+          Masuk ke Akun
+        </button>
+
+        <p id="login-message" role="alert"></p>
+      </form>
+
+      <div class="help-box" id="bantuan">
+        <strong>Belum memiliki akun atau lupa kata sandi?</strong>
+
+        <p>
+          Hubungi pengelola kos untuk mendapatkan bantuan.
+        </p>
+      </div>
+
+      <footer class="login-footer">
+        <span>
+          <span class="status-dot"></span>
+          Prototipe KostCare
+        </span>
+
+        <span>Pengaduan Fasilitas Kos</span>
+      </footer>
+    </section>
   </main>
 
-  <script src="script.js"></script>
+  <script>
+    const loginForm = document.querySelector("#login-form");
+    const loginMessage = document.querySelector("#login-message");
+
+    loginForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      const role = document.querySelector("#role").value;
+      const email = document.querySelector("#email").value.trim();
+      const password = document.querySelector("#password").value;
+
+      if (
+        role === "penghuni" &&
+        email === "nisa@kostcare.id" &&
+        password === "penghuni123"
+      ) {
+        window.location.href = "dashboard.html";
+      } else if (
+        role === "admin" &&
+        email === "admin@kostcare.id" &&
+        password === "admin123"
+      ) {
+        window.location.href = "dashboard-admin.html";
+      } else {
+        loginMessage.textContent =
+          "Peran, email, atau kata sandi tidak sesuai.";
+
+        loginMessage.style.color = "#c92323";
+      }
+    });
+  </script>
 </body>
 </html>

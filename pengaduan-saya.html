@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Pengaduan Saya - KostCare</title>
+
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+  <div class="app-layout">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-icon">⌂</div>
+
+        <div>
+          <strong>KostCare</strong>
+          <span>Sistem Pengaduan Kos</span>
+        </div>
+      </div>
+
+      <div class="sidebar-label">
+        <strong>Panel Layanan</strong>
+        <span>Akses Terpadu Fasilitas</span>
+      </div>
+
+      <nav class="sidebar-menu">
+        <a href="dashboard.html">▦ &nbsp; Dashboard</a>
+
+        <a href="pengaduan-baru.html">
+          ⊕ &nbsp; Buat Pengaduan
+        </a>
+
+        <a href="pengaduan-saya.html" class="active">
+          ▤ &nbsp; Pengaduan Saya
+        </a>
+      </nav>
+
+      <a href="index.html" class="logout">Keluar</a>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <span>Sistem Manajemen KostCare / Pengaduan Saya</span>
+
+        <div class="user-info">
+          <strong>Nisa</strong>
+          <span>Penghuni · Kamar A03</span>
+        </div>
+      </header>
+
+      <div class="page-content">
+        <section class="page-heading">
+          <h1>Daftar Pengaduan Saya</h1>
+
+          <p>
+            Lihat riwayat laporan kerusakan dan perkembangan
+            penanganannya.
+          </p>
+        </section>
+
+        <section class="content-card">
+          <div class="card-heading">
+            <div>
+              <h2>Riwayat Pengaduan</h2>
+              <p>3 laporan fasilitas kos</p>
+            </div>
+
+            <a href="pengaduan-baru.html" class="primary-button">
+              + Buat Pengaduan
+            </a>
+          </div>
+
+          <div class="complaint-list">
+            <article class="complaint-item">
+              <div class="complaint-info">
+                <span class="report-id">KC-001</span>
+                <h3>Keran kamar mandi bocor</h3>
+                <p>Air dan Plumbing · Kamar A03</p>
+                <small>26 Oktober 2026</small>
+              </div>
+
+              <div class="complaint-actions">
+                <span class="complaint-status processing">Diproses</span>
+                <a href="detail-pengaduan.html" class="secondary-button">
+                  Lihat Detail
+                </a>
+              </div>
+            </article>
+
+            <article class="complaint-item">
+              <div class="complaint-info">
+                <span class="report-id">KC-002</span>
+                <h3>Lampu kamar mati</h3>
+                <p>Listrik · Kamar A03</p>
+                <small>26 Oktober 2026</small>
+              </div>
+
+              <div class="complaint-actions">
+                <span class="complaint-status waiting">Menunggu</span>
+              </div>
+            </article>
+
+            <article class="complaint-item">
+              <div class="complaint-info">
+                <span class="report-id">KC-003</span>
+                <h3>Kunci pintu sulit diputar</h3>
+                <p>Pintu dan Kunci · Kamar A03</p>
+                <small>25 Oktober 2026</small>
+              </div>
+
+              <div class="complaint-actions">
+                <span class="complaint-status finished">Selesai</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-card complaint-guide">
+          <h2>Panduan Pelaporan Fasilitas KostCare</h2>
+          <p>
+            Sampaikan kendala fasilitas kos dengan jelas agar dapat
+            ditindaklanjuti oleh pengelola.
+          </p>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,915 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f8f7fd;
+  color: #172136;
+  font-family: Arial, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Menu samping */
+
+.sidebar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  width: 245px;
+  height: 100vh;
+  padding: 26px 18px;
+  flex-shrink: 0;
+  background: #ffffff;
+  border-right: 1px solid #ececf3;
+}
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 8px;
+}
+
+.brand-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: #08786d;
+  color: #ffffff;
+  border-radius: 10px;
+  font-size: 26px;
+}
+
+.sidebar-brand strong,
+.sidebar-brand span {
+  display: block;
+}
+
+.sidebar-brand strong {
+  color: #00665d;
+  font-size: 19px;
+}
+
+.sidebar-brand span {
+  margin-top: 3px;
+  color: #52605f;
+  font-size: 12px;
+}
+
+.sidebar-label {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin: 25px 0 20px;
+  padding: 10px 12px;
+  background: #f0f2ff;
+  border-radius: 8px;
+}
+
+.sidebar-label strong {
+  color: #00665d;
+  font-size: 13px;
+}
+
+.sidebar-label span {
+  color: #52605f;
+  font-size: 12px;
+}
+
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.sidebar-menu a {
+  display: block;
+  padding: 13px 14px;
+  color: #465452;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.sidebar-menu a:hover {
+  background: #edf7f5;
+}
+
+.sidebar-menu a.active {
+  background: #0b786c;
+  color: #ffffff;
+}
+
+.logout {
+  margin-top: auto;
+  padding: 13px 14px;
+  color: #c92323;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Isi halaman */
+
+.main-content {
+  min-width: 0;
+  flex: 1;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 72px;
+  padding: 14px 30px;
+  background: #fbfaff;
+  border-bottom: 1px solid #eeeef5;
+  color: #465452;
+  font-size: 13px;
+}
+
+.user-info {
+  flex-shrink: 0;
+  text-align: right;
+}
+
+.user-info strong,
+.user-info span {
+  display: block;
+}
+
+.user-info span {
+  margin-top: 3px;
+  font-size: 12px;
+}
+
+.page-content {
+  max-width: 1350px;
+  margin: 0 auto;
+  padding: 28px;
+}
+
+.welcome-card,
+.content-card,
+.stat-card {
+  background: #ffffff;
+  border: 1px solid #f0f0f4;
+  border-radius: 14px;
+  box-shadow: 0 2px 6px rgba(30, 47, 44, 0.03);
+}
+
+.welcome-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 30px;
+  background: linear-gradient(110deg, #ffffff 55%, #e8f7f3);
+}
+
+.room-badge {
+  display: inline-block;
+  padding: 6px 10px;
+  background: #e5f2ef;
+  color: #00675c;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.welcome-card h1 {
+  margin: 12px 0;
+  font-size: 36px;
+}
+
+.welcome-card p {
+  max-width: 650px;
+  margin: 0;
+  color: #52605f;
+  line-height: 1.6;
+}
+
+.primary-button {
+  display: inline-block;
+  padding: 14px 18px;
+  flex-shrink: 0;
+  background: #0b786c;
+  color: #ffffff;
+  border-radius: 9px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.primary-button:hover {
+  background: #08665d;
+}
+
+/* Kartu statistik */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 135px;
+  padding: 20px;
+}
+
+.stat-card > span {
+  color: #52605f;
+  font-size: 14px;
+}
+
+.stat-card strong {
+  font-size: 29px;
+}
+
+.stat-card small {
+  color: #007368;
+  line-height: 1.4;
+}
+
+/* Daftar laporan dan tiket */
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.content-card {
+  min-width: 0;
+  padding: 22px;
+}
+
+.content-card h2 {
+  margin: 0;
+  font-size: 19px;
+}
+
+.content-card p {
+  color: #52605f;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.card-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.card-heading p {
+  margin: 5px 0 0;
+}
+
+.card-heading a {
+  flex-shrink: 0;
+  color: #006b60;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.report-list {
+  margin-top: 20px;
+}
+
+.report-item {
+  display: grid;
+  grid-template-columns: 65px 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 17px 0;
+  border-top: 1px solid #f0f1f5;
+}
+
+.report-id {
+  color: #006b60;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.report-item strong,
+.report-item small {
+  display: block;
+}
+
+.report-item strong {
+  font-size: 14px;
+}
+
+.report-item small {
+  margin-top: 5px;
+  color: #66716f;
+  line-height: 1.4;
+}
+
+.report-room {
+  color: #52605f;
+  font-size: 13px;
+}
+
+.ticket-label {
+  display: block;
+  margin-bottom: 15px;
+  color: #006b60;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.ticket-details {
+  margin-top: 18px;
+  border-top: 1px solid #edf0f1;
+}
+
+.ticket-details > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 0;
+  font-size: 13px;
+}
+
+.ticket-details span {
+  color: #52605f;
+}
+
+.status-badge {
+  padding: 6px 10px;
+  background: #e4f4ef;
+  color: #006b60;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.secondary-button {
+  display: block;
+  margin-top: 12px;
+  padding: 12px;
+  background: #e8f5f2;
+  color: #006b60;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Panduan */
+
+.help-section {
+  margin-top: 28px;
+}
+
+.help-section > h2 {
+  font-size: 19px;
+}
+
+.help-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.help-grid h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+/* Tampilan tablet dan HP */
+
+@media (max-width: 900px) {
+  .sidebar {
+    width: 200px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .help-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .app-layout {
+    display: block;
+  }
+
+  .sidebar {
+    position: static;
+    width: 100%;
+    height: auto;
+    padding: 16px;
+    border-right: 0;
+    border-bottom: 1px solid #ececf3;
+  }
+
+  .sidebar-label {
+    display: none;
+  }
+
+  .sidebar-menu {
+    flex-direction: row;
+    gap: 6px;
+    margin-top: 16px;
+    overflow-x: auto;
+  }
+
+  .sidebar-menu a {
+    padding: 10px;
+    flex-shrink: 0;
+    font-size: 12px;
+  }
+
+  .logout {
+    align-self: flex-start;
+    margin-top: 8px;
+    padding: 8px 10px;
+  }
+
+  .topbar {
+    min-height: auto;
+    padding: 14px 16px;
+  }
+
+  .topbar > span {
+    display: none;
+  }
+
+  .user-info {
+    margin-left: auto;
+  }
+
+  .page-content {
+    padding: 16px;
+  }
+
+  .welcome-card {
+    align-items: stretch;
+    flex-direction: column;
+    padding: 22px;
+  }
+
+  .welcome-card h1 {
+    font-size: 28px;
+  }
+
+  .stats-grid {
+    gap: 10px;
+  }
+
+  .stat-card {
+    min-height: 120px;
+    padding: 16px;
+  }
+
+  .content-card {
+    padding: 18px;
+  }
+
+  .report-item {
+    grid-template-columns: 58px 1fr;
+  }
+
+  .report-room {
+    grid-column: 2;
+  }
+}
+
+/* Halaman form pengaduan */
+
+.page-heading {
+  margin-bottom: 22px;
+}
+
+.page-heading h1 {
+  margin: 0 0 10px;
+  font-size: 28px;
+}
+
+.page-heading p {
+  margin: 0;
+  color: #52605f;
+  line-height: 1.6;
+}
+
+.complaint-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(230px, 1fr);
+  align-items: start;
+  gap: 18px;
+}
+
+.input-group {
+  margin-bottom: 22px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #172136;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea {
+  display: block;
+  width: 100%;
+  padding: 13px 14px;
+  background: #f1f2fd;
+  border: 1px solid #e2e5f0;
+  border-radius: 8px;
+  color: #172136;
+  font: inherit;
+}
+
+.input-group textarea {
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.input-group input:focus,
+.input-group select:focus,
+.input-group textarea:focus {
+  border-color: #0b786c;
+  outline: 2px solid rgba(11, 120, 108, 0.15);
+}
+
+.input-group input[readonly] {
+  color: #52605f;
+  background: #e9edf9;
+}
+
+.input-group input[type="file"] {
+  padding: 11px;
+  background: #f7f8fd;
+}
+
+.input-group small {
+  display: block;
+  margin-top: 7px;
+  color: #66716f;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.form-actions button {
+  border: 0;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.cancel-button {
+  display: inline-block;
+  padding: 14px 20px;
+  background: #eef0fb;
+  color: #465452;
+  border-radius: 9px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.guide-card h2 {
+  margin-bottom: 18px;
+}
+
+.guide-item {
+  padding: 14px 0;
+  border-top: 1px solid #edf0f1;
+}
+
+.guide-item strong {
+  font-size: 14px;
+}
+
+.guide-item p {
+  margin: 6px 0 0;
+}
+
+@media (max-width: 900px) {
+  .complaint-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .page-heading h1 {
+    font-size: 23px;
+    line-height: 1.3;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .form-actions .primary-button,
+  .form-actions .cancel-button {
+    width: 100%;
+  }
+}
+
+/* Halaman Pengaduan Saya */
+
+.complaint-list {
+  margin-top: 20px;
+}
+
+.complaint-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px 0;
+  border-top: 1px solid #edf0f1;
+}
+
+.complaint-info h3 {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.complaint-info p {
+  margin: 0 0 6px;
+}
+
+.complaint-info small {
+  color: #66716f;
+  font-size: 12px;
+}
+
+.complaint-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.complaint-actions .secondary-button {
+  margin-top: 0;
+  white-space: nowrap;
+}
+
+.complaint-status {
+  display: inline-block;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.complaint-status.processing {
+  background: #e9efff;
+  color: #2851bd;
+}
+
+.complaint-status.waiting {
+  background: #fff5df;
+  color: #a35a00;
+}
+
+.complaint-status.finished {
+  background: #e3f7ee;
+  color: #087658;
+}
+
+.complaint-guide {
+  margin-top: 20px;
+}
+
+@media (max-width: 700px) {
+  .complaint-item {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .complaint-actions {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  .card-heading {
+    flex-wrap: wrap;
+  }
+}
+
+/* Halaman Detail Pengaduan */
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #006b60;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.detail-heading {
+  margin-bottom: 22px;
+  padding: 28px;
+  background: linear-gradient(110deg, #ffffff 55%, #e7f8f3);
+  border: 1px solid #f0f0f4;
+  border-radius: 14px;
+}
+
+.detail-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.detail-id {
+  padding: 7px 10px;
+  background: #eef0ff;
+  border-radius: 5px;
+  color: #172136;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.detail-heading h1 {
+  margin: 16px 0 10px;
+  font-size: 32px;
+}
+
+.detail-heading p {
+  margin: 0;
+  color: #52605f;
+  line-height: 1.5;
+}
+
+.detail-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(240px, 1fr);
+  align-items: start;
+  gap: 20px;
+}
+
+.detail-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin: 22px 0;
+  padding: 20px;
+  background: #f7f8fd;
+  border-radius: 10px;
+}
+
+.detail-info-grid span,
+.detail-info-grid strong {
+  display: block;
+}
+
+.detail-info-grid span {
+  margin-bottom: 7px;
+  color: #66716f;
+  font-size: 12px;
+}
+
+.detail-info-grid strong {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.detail-layout h3 {
+  margin-top: 24px;
+  font-size: 15px;
+}
+
+.description-box {
+  padding: 18px;
+  background: #f0f2fd;
+  border-left: 4px solid #00776b;
+  border-radius: 5px 10px 10px 5px;
+  line-height: 1.6;
+}
+
+.detail-attachment,
+.emergency-card {
+  margin-top: 20px;
+}
+
+.attachment-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 160px;
+  padding: 20px;
+  background: #eef5f3;
+  border-radius: 10px;
+  color: #52605f;
+  text-align: center;
+}
+
+.timeline {
+  margin-top: 20px;
+  padding-left: 18px;
+  border-left: 2px solid #b9ddd6;
+}
+
+.timeline-item {
+  position: relative;
+  padding: 0 0 20px 12px;
+}
+
+.timeline-item::before {
+  position: absolute;
+  top: 4px;
+  left: -25px;
+  width: 12px;
+  height: 12px;
+  background: #0b786c;
+  border: 3px solid #e2f4f0;
+  border-radius: 50%;
+  content: "";
+}
+
+.timeline-item strong,
+.timeline-item small {
+  display: block;
+}
+
+.timeline-item strong {
+  font-size: 14px;
+}
+
+.timeline-item small {
+  margin-top: 6px;
+  color: #66716f;
+  line-height: 1.4;
+}
+
+.timeline-item p {
+  margin: 8px 0 0;
+}
+
+@media (max-width: 900px) {
+  .detail-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .detail-heading {
+    padding: 22px;
+  }
+
+  .detail-heading h1 {
+    font-size: 25px;
+    line-height: 1.25;
+  }
+
+  .detail-info-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
